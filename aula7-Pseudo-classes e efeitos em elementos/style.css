@@ -1,6 +1,6 @@
 button:hover {
     background-color: green;
-    color = white;
+    color: white;
 }
 input:focus {
     border:2px solid green;
@@ -23,7 +23,7 @@ tr:nth-child(odd) {/*linhas ímpares*/
 }
 
 table {
-    border-collapse: collapse
+    border-collapse: collapse;
     with:50%;
 }
 
